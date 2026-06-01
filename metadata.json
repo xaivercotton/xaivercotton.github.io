@@ -1,0 +1,6 @@
+{
+  "name": "Bow Aesthetic Portfolio",
+  "description": "A pink and white coquette-themed personal portfolio website featuring delicate ribbons, interactive present-box projects, a skills bead-shelf, and a guestbook message board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
